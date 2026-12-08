@@ -1,0 +1,9 @@
+# Claude Code – cau hinh rieng tren may
+.claude/settings.local.json
+
+# Ket qua chay thu skill
+*-workspace/
+
+# He dieu hanh
+.DS_Store
+Thumbs.db
